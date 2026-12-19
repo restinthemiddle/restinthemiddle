@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.18](https://github.com/restinthemiddle/restinthemiddle/compare/v2.3.17...v2.3.18) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/text to v0.45.0 ([f7db1a8](https://github.com/restinthemiddle/restinthemiddle/commit/f7db1a88a3e1e977053adc17fc947b8c01a1714f))
+
 ## [2.3.17](https://github.com/restinthemiddle/restinthemiddle/compare/v2.3.16...v2.3.17) (2026-11-17)
 
 
